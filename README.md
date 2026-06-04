@@ -59,7 +59,7 @@ Practice projects involving arrays, strings, pointers, structs, and linked lists
 
 # Career Goal
 
-I am good at mathematical thiking, and problem-solving skills.
+I am good at mathematical thinking, and problem-solving skills.
 I am currently looking for software engineering internship opportunities where I can apply my skills, and programming fundamentals to real-world projects.
 
 I enjoy breaking complex problems into smaller steps, understanding how systems work at a low level, and continuously improving my coding skills through practical projects.
